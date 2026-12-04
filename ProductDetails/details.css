@@ -1,0 +1,234 @@
+/* Global styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Main product card */
+.product-card {
+    width: 85%;
+    max-width: 1100px;
+    min-height: 450px;
+    margin: 50px auto 30px;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Product image */
+.product-card img {
+    width: 300px;
+    height: 350px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+/* Product information */
+.product-info {
+    width: 55%;
+    padding: 20px;
+}
+
+.product-info h2 {
+    font-size: 30px;
+    color: #222;
+    margin-bottom: 18px;
+}
+
+.product-info p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.product-info h3 {
+    font-size: 23px;
+    color: #222;
+    margin: 20px 0;
+}
+
+/* Buttons */
+#addToCart{
+  position: relative;
+  padding: 13px 20px;
+  border-radius: 7px;
+  border: 1px solid rgb(61, 106, 255);
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 2px;
+  background: transparent;
+  color: black;
+  background-color: rgb(61, 106, 255);
+  overflow: hidden;
+  box-shadow: 0 0 0 0 transparent;
+  -webkit-transition: all 0.2s ease-in;
+  -moz-transition: all 0.2s ease-in;
+  transition: all 0.2s ease-in;
+}
+
+#addToCart:hover {
+  background: rgb(61, 106, 255);
+  box-shadow: 0 0 30px 5px rgba(0, 142, 236, 0.815);
+  -webkit-transition: all 0.2s ease-out;
+  -moz-transition: all 0.2s ease-out;
+  transition: all 0.2s ease-out;
+}
+
+#addToCart:hover::before {
+  -webkit-animation: sh02 0.5s 0s linear;
+  -moz-animation: sh02 0.5s 0s linear;
+  animation: sh02 0.5s 0s linear;
+}
+
+#addToCart::before {
+  content: '';
+  display: block;
+  width: 0px;
+  height: 86%;
+  position: absolute;
+  top: 7%;
+  left: 0%;
+  opacity: 0;
+  background: #fff;
+  box-shadow: 0 0 50px 30px #fff;
+  -webkit-transform: skewX(-20deg);
+  -moz-transform: skewX(-20deg);
+  -ms-transform: skewX(-20deg);
+  -o-transform: skewX(-20deg);
+  transform: skewX(-20deg);
+}
+
+@keyframes sh02 {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+
+#addToCart:active {
+  box-shadow: 0 0 0 0 transparent;
+  -webkit-transition: box-shadow 0.2s ease-in;
+  -moz-transition: box-shadow 0.2s ease-in;
+  transition: box-shadow 0.2s ease-in;
+}
+
+/* Back To Home */
+
+/* From Uiverse.io by absoluteSTrange */ 
+#backToHome {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 0;
+  background-color: rgb(255, 56, 86);
+  letter-spacing: 1.5px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  box-shadow: rgb(201, 46, 70) 0px 10px 0px 0px;
+  color: hsl(0, 0%, 100%);
+  cursor: pointer;
+}
+
+#backToHome:hover {
+  box-shadow: rgb(201, 46, 70) 0px 7px 0px 0px;
+}
+
+#backToHome:active {
+  background-color: rgb(255, 56, 86);
+  /*50, 168, 80*/
+  box-shadow: rgb(201, 46, 70) 0px 0px 0px 0px;
+  transform: translateY(5px);
+  transition: 200ms;
+}
+
+
+
+
+
+/* Customer reviews section */
+.product-bottom {
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px 35px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: static;
+}
+
+.product-bottom h2 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* Individual reviews */
+.product-bottom p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    margin: 12px 0;
+}
+
+/* Review stars */
+.product-bottom .rating {
+    color: #f5a623;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+
+    .product-card {
+        width: 55%;
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .product-card img {
+        width: 50%;
+        height: 180px;
+    }
+
+    .product-info {
+        width: 70%;
+        padding: 10px;
+    }
+
+    .product-info h2 {
+        font-size: 24px;
+    }
+
+    .product-bottom {
+        width: 40%;
+        padding: 20px;
+    }
+}
